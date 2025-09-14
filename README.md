@@ -79,5 +79,5 @@ Experienced Data Scientist with **3+ years** leading **data-driven growth strate
 
 ---
 
-**Contact:** waqilshopnil@gmail.com | [LinkedIn](your-url) | [GitHub](https://github.com/waqil52)
+**Contact:** waqilshopnil@gmail.com | [LinkedIn](https://www.linkedin.com/in/waqilur-rahman-chowdhury/) | [GitHub](https://github.com/waqil52)
 
