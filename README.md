@@ -15,13 +15,13 @@ Here are some ideas to get you started:
 
 # Waqilur Rahman Chowdhury
 
-**Data Scientist II @ Pathao | 4+ Years as Tech Professional**
+**Data Scientist II @ Pathao | 4+ Years Experience serving Business Critical requirements**
 
 ---
 
 ## About Me
 
-Experienced Data Scientist with **3+ years** leading **data-driven growth strategies**. Currently managing a team of **7+ scientists & analysts** while building **scalable Data/ML infrastructure** at one of Bangladesh's largest tech companies.
+Experienced Data Scientist with **4+ years** leading **data-driven growth strategies**. Currently managing & mentoring a team of **7+ scientists & analysts** while building **scalable Data/ML infrastructure** at one of Bangladesh's largest tech companies.
 
 **Key Achievement:** Delivered **400%+ growth** in ride-sharing platform through strategic insights and predictive modeling.
 
@@ -31,11 +31,11 @@ Experienced Data Scientist with **3+ years** leading **data-driven growth strate
 
 | **Project** | **Impact** | **Tech Stack** 
 |-------------|------------|----------------
-| **End-to-End Data Platform** | Serves entire Pathao Pay vertical | dbt, SQL, Python, GCP |
-| **Cost-Effective Analytics Platform** | Mixpanel alternative using Firebase | dbt, Looker, Firebase |
-| **Efficient Incentive Disbursement** | Disbursing effective monetary treatments for customers | Python, GRF 
-| **Churn Prediction System** | Explainable ML for user/driver retention | Python, CatBoost, SHAP |
-| **Computer Vision OCR** | Automated driver onboarding | OpenCV, TensorFlow, Python |
+| **Cost-Effective Analytics Platform** | Mixpanel alternative of product analytics platform | dbt, SQL, Looker, Firebase |
+| **Efficient Incentive Disbursement** | Disbursing effective monetary treatments for customers | Python, SQL, GRF
+| **Food Deliverymen Slotting Prediction** | Allocating delivery slots based on customer order pattern | Python, SQL, Statsmodel 
+| **Churn Prediction System** | Explainable ML for user/driver retention | Python, SQL, CatBoost |
+| **Computer Vision OCR** | Automated driver onboarding | PP-OCR, TensorFlow, Python |
 
 
 ## **Core Competencies**
@@ -63,10 +63,10 @@ Experienced Data Scientist with **3+ years** leading **data-driven growth strate
 
 ## Technologies
 
-**Core:** Python, SQL, JavaScript  
-**ML:** TensorFlow, PyTorch, scikit-learn, XGBoost  
+**Core:** Python, SQL 
+**ML:** TensorFlow, PyTorch, scikit-learn, Statsmodel, OpenCV
 **Cloud:** Google Cloud Platform, BigQuery, dbt  
-**Analytics:** Tableau, Looker, Metabase  
+**Analytics:** Tableau, Looker Studio, Redash, Metabase  
 
 ---
 
